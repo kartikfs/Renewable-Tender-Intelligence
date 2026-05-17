@@ -1,0 +1,4 @@
+/* Minimal app-level CSS. Most styling is in index.css using Tailwind utility classes. */
+.App {
+  min-height: 100vh;
+}

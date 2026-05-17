@@ -1,0 +1,135 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) + Archetype 1 Soft Palette",
+  "emotion_and_vibe": "Trustworthy, fast, official-data-friendly, modern intelligence tool. PitchBook/Bloomberg feel but applied to the renewable energy sector. High density but extreme clarity.",
+  "colors": {
+    "background": "#F7FBFF",
+    "surface": "#FFFFFF",
+    "primary": "#2F80ED",
+    "accent_sky": "#56CCF2",
+    "text_primary": "#102A43",
+    "text_secondary": "#627D98",
+    "border_default": "#D9EAF7",
+    "border_soft": "#BFE3FF",
+    "status": {
+      "success": "#12B76A",
+      "warning": "#F79009",
+      "error": "#F04438",
+      "awarded": "#7C3AED",
+      "neutral": "#EEF6FF"
+    },
+    "hover": {
+      "surface_hover": "#F0F8FF"
+    },
+    "gradients": {
+      "hero_overlay": "bg-gradient-to-r from-slate-900/60 via-slate-900/40 to-transparent",
+      "data_shimmer": "linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent)"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "headings": "Plus Jakarta Sans, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-[#102A43] leading-none",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-[#102A43]",
+      "h3": "text-xl font-semibold text-[#102A43]",
+      "body_base": "text-sm md:text-base text-[#627D98] leading-relaxed",
+      "data_label": "text-xs font-semibold tracking-[0.1em] uppercase text-[#627D98]",
+      "data_value": "text-sm md:text-base font-medium text-[#102A43]"
+    },
+    "rules": {
+      "data_numbers": "Always use font-mono (JetBrains Mono) for capacities (MW), IDs, and exact dates for vertical alignment.",
+      "headings": "Never center unless in a hero section. Left-align for data scanning.",
+      "lines": "Titles in tender cards must use line-clamp-2."
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Mode B: Control Room Grid. Every pixel must be utilized for data clarity, but generous internal padding (p-6) inside cards prevents claustrophobia.",
+    "bento_grid": {
+      "stats_row": "grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4",
+      "main_feed": "grid-cols-1 lg:grid-cols-12 gap-6",
+      "feed_sidebar": "col-span-1 lg:col-span-3",
+      "feed_content": "col-span-1 lg:col-span-9"
+    },
+    "spacing_scale": {
+      "card_padding": "p-5 sm:p-6",
+      "section_gap": "gap-8 lg:gap-12"
+    }
+  },
+  "components": {
+    "tender_card": {
+      "background": "bg-white",
+      "border": "border border-[#D9EAF7]",
+      "radius": "rounded-2xl",
+      "hover": "hover:bg-[#F0F8FF] hover:shadow-[0_8px_30px_rgba(47,128,237,0.08)] transition-all duration-200",
+      "anatomy": "Top: Status Badge + Technology Badges. Middle: 2-line clamped title. Bottom: Grid of Capacity, Date, and prominent Deadline."
+    },
+    "badges": {
+      "style": "Soft background with high-contrast text. No heavy borders.",
+      "radius": "rounded-full px-3 py-1",
+      "typography": "text-xs font-semibold uppercase tracking-wider",
+      "examples": {
+        "open": "bg-[#12B76A]/10 text-[#12B76A]",
+        "closing_soon": "bg-[#F79009]/10 text-[#F79009]",
+        "awarded": "bg-[#7C3AED]/10 text-[#7C3AED]"
+      }
+    },
+    "buttons": {
+      "primary": "bg-[#2F80ED] hover:bg-[#1E60B8] text-white rounded-lg px-4 py-2 font-medium transition-colors",
+      "secondary": "bg-white border border-[#D9EAF7] hover:bg-[#F0F8FF] text-[#102A43] rounded-lg px-4 py-2 font-medium transition-colors"
+    },
+    "tables": {
+      "header": "bg-[#F7FBFF] text-[#627D98] text-xs uppercase tracking-wider font-semibold border-b border-[#D9EAF7] py-3 px-4 text-left",
+      "row": "border-b border-[#D9EAF7]/50 hover:bg-[#F0F8FF] transition-colors",
+      "cell": "py-3 px-4 text-sm text-[#102A43]"
+    }
+  },
+  "interactions_and_motion": {
+    "hover_states": "All interactive elements must have a visual change. Use `-translate-y-0.5` on tender cards on hover.",
+    "loaders": "Use subtle shimmer skeletons (bg-slate-200 with animated gradient) for data loading. No spinning wheels for data grids.",
+    "transitions": "Use `transition-all duration-200 ease-in-out` universally for color and transform shifts."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "stroke_width": "1.5px to 2px for a crisp, technical feel.",
+    "usage": "Use icons heavily in the left sidebar filters and as data labels (e.g., calendar icon for dates, zap icon for MW capacity)."
+  },
+  "media_and_assets": {
+    "hero_backgrounds": [
+      {
+        "url": "https://static.prod-images.emergentagent.com/jobs/833a1ff4-84ab-45e0-8cbe-448ac27cd067/images/6622119d5bf4efe7148f9b88520455388a7c0430e702a13b376df9e6641f976f.png",
+        "category": "Hero Background",
+        "description": "Premium abstract 3D composition with matte white and transparent glass geometric shapes, representing data intelligence."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "Data Texture",
+        "description": "Blue background with lines and dots, good for header overlays or source registry banners."
+      }
+    ],
+    "contextual_images": [
+      {
+        "url": "https://images.unsplash.com/photo-1466629437334-b4f6603563c5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "Marketing Content",
+        "description": "Landscape photography of windmills under sunset, use for methodology or about page sections."
+      }
+    ]
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a `data-testid` attribute.",
+    "convention": "kebab-case, role-based (e.g., `data-testid=\"search-tender-input\"`, `data-testid=\"tender-card-link\"`, `data-testid=\"filter-state-dropdown\"`)"
+  },
+  "instructions_to_main_agent": [
+    "Install Google Fonts in index.html: Plus Jakarta Sans, Inter, and JetBrains Mono.",
+    "Implement the Layout using a fixed Sidebar + Main Content area for the App/Dashboard feeling, rather than a scrolling marketing site.",
+    "Use Shadcn UI extensively, but strip out the default gray borders and replace them with the specified #D9EAF7 borders.",
+    "For Tender Cards, ensure the 'Deadline' is the most visually prominent data point (perhaps using a soft red or warning background if it's within 7 days).",
+    "Build the 7 admin pages with high-density data tables. The tables should feel like Excel/Airtable - compact row height, sticky headers.",
+    "For the Source Coverage page, use a Bento Grid showing source health metrics.",
+    "Never use placeholder image links. Use only the URLs provided in the media_and_assets section.",
+    "Ensure all interactive components (buttons, links, inputs) have rigorous hover states and data-testid attributes."
+  ]
+}
